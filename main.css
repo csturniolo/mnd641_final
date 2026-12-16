@@ -1,0 +1,93 @@
+/* 	If you choose to create a mixed (vertical/horizontal) layout for your final project,
+	you will need the two "CSS grid" selectors below. In your HTML document, wrap whatever
+	content you want to follow the grid in a <div> with the class "wrapper." Then in the
+	selectors below, specify what settings you want for "grid-template-columns," "gap,"
+	and "max-width." You can also apply other properties to both the "wrapper" and
+	"@media" selectors that are needed for your design.  */
+
+.wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;  /*  <= Edit this setting per your design.  */
+	gap: 20px;  /*  <= Edit this setting per your design.  */
+}
+
+@media (max-width: 700px) {  /*  <= 700px is a good default "breakpoint," but you can adjust as needed.  */
+	.wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+/*  Input the rest of your CSS below.  */
+
+body {
+	margin: 0px auto;
+	max-width: 1200px;
+	padding: 0px 20px;
+	background-color: burlywood;
+}
+
+.headline {
+	font-family: "Georama", serif;
+	font-size: 48px;
+	padding: 20px;
+	background-color: whitesmoke;
+}
+
+.byline {
+	font-family: Kreon, serif;
+	font-size: 20px;
+	color: slategray;
+	padding: 15px;
+}
+
+.article-section {
+		font-family: "Georama", serif;
+		font-size: 24px;
+		line-height: 32px;
+		padding: 6px;
+		color: darkslategrey;
+		background-color: whitesmoke;
+		max-width: 90%;
+		margin: 8px auto;
+}
+
+.body-text {
+	font-family: "Roboto Serif", sans-serif;
+	font-size: 16px;
+	line-height: 24px;
+	padding: 5px;
+	color: darkslategrey;
+	background-color: whitesmoke;
+	max-width: 90%;
+	margin: 0px auto;
+}
+
+.photo-caption {
+	font-family: "Fraunces", sans-serif;
+	font-size: 12px;
+	padding: 0px 0px 0px 0px;
+}
+
+.viz1 {
+	padding: 20px;
+	margin: 10px;
+}
+
+.viz2 {
+	padding: 20px;
+	margin: 10px;
+}
+
+.picture
+{
+	max-width: 1000px;
+}
+
+img {
+	max-width: 100%;
+}
+
+.divider {
+	margin: 60px;
+	border-top: 2px white solid 
+}
