@@ -66,6 +66,8 @@ body {
 	font-family: "Fraunces", sans-serif;
 	font-size: 12px;
 	padding: 0px 0px 0px 0px;
+	max-width: 600px;
+	margin: auto;
 }
 
 .viz1 {
@@ -81,6 +83,7 @@ body {
 .picture
 {
 	max-width: 1000px;
+	margin: auto;
 }
 
 img {
